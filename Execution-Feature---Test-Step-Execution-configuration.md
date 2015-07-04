@@ -13,7 +13,7 @@ this setting will work on AND mode with $tlCfg->exec_cfg->steps_exec
 
 Option has been added to provide fine grain control.
 
-User can configure TestLink to use notes & exec result on step, but disable file upload.
-$tlCfg->exec_cfg->steps_exec = TRUE 
-$tlCfg->exec_cfg->steps_exec_attachments = FALSE
+User can configure TestLink to use notes & exec result on step, but disable file upload.  
+$tlCfg->exec_cfg->steps_exec = TRUE  
+$tlCfg->exec_cfg->steps_exec_attachments = FALSE  
 
