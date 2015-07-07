@@ -1,7 +1,7 @@
 ## $tlCfg->exec_cfg->features->exec_duration->enabled
 Present since version: 1.9.4  
 Possible values: `true`, `false` (boolean)  
-Default value: `false`
+Default value: `true`
 
 `$tlCfg->exec_cfg->features->exec_duration->enabled = false;`
 
