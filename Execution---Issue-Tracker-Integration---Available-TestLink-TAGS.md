@@ -1,7 +1,7 @@
 When creating an Issue using the available API, you can provide some TestLink data in the issue description
 simply using one of the following TAGS, that will be replaced before sending info to issue tracking system
 
-%%TESTER%%       User (login name) that is creating the issue
+%%TESTER%%&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;User (login name) that is creating the issue
 
 %%BUILD%%        Build Name
 
