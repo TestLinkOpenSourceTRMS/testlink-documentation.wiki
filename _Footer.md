@@ -1,1 +1,1 @@
-huj
+pozdrawiam testlink gowno nie dziala.
