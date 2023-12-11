@@ -1,3 +1,3 @@
 pozdrawiam testlink gowno nie dziala.
 
-rel michal to pedałek małyh co ma surka szymona w swojej dupie.
+rel michal to pedałek mały co ma surka szymona w swojej dupie.
