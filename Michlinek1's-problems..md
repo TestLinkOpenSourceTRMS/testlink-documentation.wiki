@@ -1,5 +1,9 @@
 # Michlinek1's problems is a series of testlink errors.
 ## He finally couln't get it working and gave up.
+Michał "Dałnington" Placzek, serce w wyścigach uczuć,
+Pantofelkiem śmiga, w miłości zakrętów kużdżąc smutków łuk.
+Na torze uczuć, serce mu rytmicznie biegnie,
+Dałningtonie w ksywce, w miłości wyścig trwa wiecznie.
 __
 Deprecated: Function strftime() is deprecated in C:\xampp\htdocs\testlink\config.inc.php on line 2022
 
